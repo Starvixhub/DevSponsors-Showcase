@@ -9,7 +9,7 @@ The project presents a curated collection of GitHub repositories, featured devel
 Rather than functioning as a real sponsorship platform, DevSponsors is a frontend design and development experiment that demonstrates how open-source information can be organized, explored, and presented through interactive web components.
 
 <p align="center">
-  <img src="DevSponsors%20-%20Showcase%20Screen.png alt="DevSponsors" width="100%">
+  <img src="DevSponsors%20-%20Showcase%20Screen.png" alt="DevSponsors" width="100%">
 </p>
 
 
