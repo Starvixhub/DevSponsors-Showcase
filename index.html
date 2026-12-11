@@ -1,0 +1,688 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DevSponsors | Developers & Open Source Showcase</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        devBg: '#0b0f19',
+                        devCard: '#111827',
+                        devBorder: '#1f2937',
+                        devAccent: '#6366f1',
+                        devGreen: '#10b981',
+                    }
+                }
+            }
+        }
+    </script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body class="bg-devBg text-slate-200 font-sans antialiased min-h-screen flex flex-col">
+
+    <!-- Header Navigation -->
+    <header class="border-b border-devBorder bg-devBg/80 backdrop-blur sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-6 h-16 flex items-center justify-between">
+            <div class="flex items-center space-x-3">
+                <div class="p-2 bg-indigo-600/20 text-indigo-400 rounded-lg border border-indigo-500/30">
+                    <i class="fa-solid fa-heart text-xl"></i>
+                </div>
+                <span class="font-bold text-xl tracking-tight text-white">Dev<span class="text-indigo-500">Sponsors</span></span>
+                <span class="text-xs bg-emerald-500/10 text-emerald-400 border border-emerald-500/20 px-2 py-0.5 rounded-full font-mono">v2.4 Live</span>
+            </div>
+            
+            <nav class="hidden md:flex items-center space-x-8 text-sm font-medium text-slate-400">
+                <a href="#projects" class="hover:text-white transition">Featured Projects (9)</a>
+                <a href="#experts" class="hover:text-white transition">Top Experts (24)</a>
+                <a href="#stats" class="hover:text-white transition">Ecosystem Stats</a>
+            </nav>
+
+            <div class="flex items-center space-x-3">
+                <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="hidden sm:flex px-4 py-2 text-sm font-medium bg-devCard hover:bg-slate-800 text-slate-200 rounded-lg border border-devBorder transition items-center space-x-2">
+                    <i class="fa-brands fa-github text-base"></i>
+                    <span>Connect GitHub</span>
+                </a>
+                <button id="mobileMenuButton" class="md:hidden w-10 h-10 rounded-lg border border-devBorder bg-devCard text-slate-200" aria-label="Open navigation" aria-expanded="false" aria-controls="mobileMenu">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+        </div>
+        <nav id="mobileMenu" class="mobile-menu hidden md:hidden border-t border-devBorder px-6 py-4 space-y-3 text-sm text-slate-300">
+            <a href="#projects" class="block hover:text-white">Featured Projects</a>
+            <a href="#trending" class="block hover:text-white">Trending Projects</a>
+            <a href="#experts" class="block hover:text-white">Top Experts</a>
+            <a href="#stats" class="block hover:text-white">Ecosystem Stats</a>
+            <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="block hover:text-white">Connect GitHub</a>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="py-12 border-b border-devBorder bg-gradient-to-b from-indigo-950/20 to-transparent">
+        <div class="max-w-7xl mx-auto px-6 text-center">
+            <h1 class="text-3xl md:text-5xl font-extrabold text-white tracking-tight mb-4">
+                Empower Open Source <span class="text-transparent bg-clip-text bg-gradient-to-r from-indigo-400 to-emerald-400">Builders</span>
+            </h1>
+            <p class="text-slate-400 max-w-2xl mx-auto text-base mb-6">
+                Connecting maintainers of high-impact open-source software with sponsors and system architects globally.
+            </p>
+            <div class="max-w-2xl mx-auto mt-7 grid grid-cols-1 sm:grid-cols-[1fr_auto_auto] gap-3">
+                <label class="search-wrap flex items-center gap-3 rounded-xl border border-devBorder bg-devCard/90 px-4 py-3 text-slate-400">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                    <input id="globalSearch" type="search" placeholder="Search projects or developers..." class="w-full bg-transparent text-sm text-white outline-none placeholder:text-slate-500" autocomplete="off">
+                </label>
+                <a href="#projects" class="rounded-xl border border-indigo-500/30 bg-indigo-600/15 px-5 py-3 text-sm font-semibold text-indigo-300 hover:bg-indigo-600/25 transition">Explore Projects</a>
+                <a href="#experts" class="rounded-xl border border-devBorder bg-devCard px-5 py-3 text-sm font-semibold text-slate-300 hover:text-white transition">Meet Experts</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Content Area -->
+    <main class="max-w-7xl mx-auto px-6 py-12 flex-grow space-y-16">
+
+        <!-- ECOSYSTEM STATS: counts reflect the showcase items below -->
+        <section id="stats" class="grid grid-cols-2 lg:grid-cols-4 gap-4">
+            <div class="stat-card bg-devCard border border-devBorder rounded-xl p-5"><span class="text-xs uppercase tracking-wider text-slate-500">Featured Projects</span><div class="mt-2 text-3xl font-bold text-white">09</div><span class="text-xs text-slate-500">Showcased repositories</span></div>
+            <div class="stat-card bg-devCard border border-devBorder rounded-xl p-5"><span class="text-xs uppercase tracking-wider text-slate-500">Experts & Maintainers</span><div class="mt-2 text-3xl font-bold text-white">24</div><span class="text-xs text-slate-500">Featured profiles</span></div>
+            <div class="stat-card bg-devCard border border-devBorder rounded-xl p-5"><span class="text-xs uppercase tracking-wider text-slate-500">Project Categories</span><div class="mt-2 text-3xl font-bold text-white">09</div><span class="text-xs text-slate-500">Featured repositories</span></div>
+            <div class="stat-card bg-devCard border border-devBorder rounded-xl p-5"><span class="text-xs uppercase tracking-wider text-slate-500">Showcase</span><div class="mt-2 text-3xl font-bold text-emerald-400">Live</div><span class="text-xs text-slate-500">Static demo experience</span></div>
+        </section>
+        
+        <!-- SECTION 1: 9 FEATURED PROJECTS -->
+        <section id="projects" class="space-y-8">
+            <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 border-b border-devBorder pb-6">
+                <div>
+                    <h2 class="text-2xl font-bold text-white flex items-center gap-2">
+                        <i class="fa-solid fa-code text-indigo-400"></i>
+                        Featured GitHub Projects (9 Repositories)
+                    </h2>
+                    <p class="text-sm text-slate-400">Active open-source tools with verified maintainer backing.</p>
+                </div>
+            </div>
+
+            <div class="flex flex-col sm:flex-row gap-3 sm:items-center sm:justify-between">
+                <p id="projectResultCount" class="text-xs text-slate-500">Showing 9 featured projects</p>
+                <div class="flex flex-wrap gap-2">
+                    <select id="languageFilter" class="filter-control rounded-lg border border-devBorder bg-devCard px-3 py-2 text-xs text-slate-300 outline-none"><option value="all">All languages</option><option>Python</option><option>TypeScript</option><option>Rust</option><option>Vue / TS</option><option>JavaScript</option><option>Zig</option><option>Go</option></select>
+                    <select id="projectSort" class="filter-control rounded-lg border border-devBorder bg-devCard px-3 py-2 text-xs text-slate-300 outline-none"><option value="default">Featured order</option><option value="stars">Most stars</option><option value="funding">Funding progress</option><option value="name">Name A-Z</option></select>
+                </div>
+            </div>
+            <div id="projectGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+
+                <!-- Project 1 -->
+                <article class="project-card bg-devCard border border-devBorder rounded-xl p-6 flex flex-col justify-between hover:border-indigo-500/50 transition cursor-pointer" tabindex="0" role="button" aria-label="View project details">
+                    <div>
+                        <div class="flex items-center space-x-3 mb-4">
+                            <img src="https://avatars.githubusercontent.com/u/95821035?s=200&v=4" class="w-10 h-10 rounded-lg border border-devBorder" alt="FastAPI">
+                            <div>
+                                <h3 class="font-bold text-white hover:text-indigo-400 transition cursor-pointer">fastapi / fastapi</h3>
+                                <span class="text-xs text-slate-500">by @tiangolo</span>
+                            </div>
+                        </div>
+                        <p class="text-sm text-slate-400 mb-6 line-clamp-2">High performance web framework for building APIs with Python 3.8+.</p>
+                    </div>
+                    <div>
+                        <div class="flex items-center justify-between text-xs text-slate-400 mb-4 pb-4 border-b border-devBorder">
+                            <span class="flex items-center gap-1"><i class="fa-solid fa-circle text-sky-400 text-[10px]"></i> Python</span>
+                            <span class="flex items-center gap-1"><i class="fa-regular fa-star text-amber-400"></i> 78.4k</span>
+                        </div>
+                        <div class="flex items-center justify-between">
+                            <span class="font-mono text-xs text-emerald-400 font-bold">$8.4k / $10k</span>
+                            <button class="px-3 py-1.5 text-xs font-semibold bg-indigo-600 hover:bg-indigo-500 text-white rounded-lg transition"><i class="fa-regular fa-heart"></i> Sponsor</button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Project 2 -->
+                <article class="project-card bg-devCard border border-devBorder rounded-xl p-6 flex flex-col justify-between hover:border-indigo-500/50 transition cursor-pointer" tabindex="0" role="button" aria-label="View project details">
+                    <div>
+                        <div class="flex items-center space-x-3 mb-4">
+                            <img src="https://avatars.githubusercontent.com/u/6814328?s=200&v=4" class="w-10 h-10 rounded-lg border border-devBorder" alt="Shadcn">
+                            <div>
+                                <h3 class="font-bold text-white hover:text-indigo-400 transition cursor-pointer">shadcn / ui</h3>
+                                <span class="text-xs text-slate-500">by @shadcn</span>
+                            </div>
+                        </div>
+                        <p class="text-sm text-slate-400 mb-6 line-clamp-2">Beautifully designed components copy and paste into your web application.</p>
+                    </div>
+                    <div>
+                        <div class="flex items-center justify-between text-xs text-slate-400 mb-4 pb-4 border-b border-devBorder">
+                            <span class="flex items-center gap-1"><i class="fa-solid fa-circle text-blue-500 text-[10px]"></i> TypeScript</span>
+                            <span class="flex items-center gap-1"><i class="fa-regular fa-star text-amber-400"></i> 65.1k</span>
+                        </div>
+                        <div class="flex items-center justify-between">
+                            <span class="font-mono text-xs text-emerald-400 font-bold">$12.1k / $15k</span>
+                            <button class="px-3 py-1.5 text-xs font-semibold bg-indigo-600 hover:bg-indigo-500 text-white rounded-lg transition"><i class="fa-regular fa-heart"></i> Sponsor</button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Project 3 -->
+                <article class="project-card bg-devCard border border-devBorder rounded-xl p-6 flex flex-col justify-between hover:border-indigo-500/50 transition cursor-pointer" tabindex="0" role="button" aria-label="View project details">
+                    <div>
+                        <div class="flex items-center space-x-3 mb-4">
+                            <img src="https://avatars.githubusercontent.com/u/12810740?s=200&v=4" class="w-10 h-10 rounded-lg border border-devBorder" alt="Tauri">
+                            <div>
+                                <h3 class="font-bold text-white hover:text-indigo-400 transition cursor-pointer">tauri-apps / tauri</h3>
+                                <span class="text-xs text-slate-500">by @tauri-apps</span>
+                            </div>
+                        </div>
+                        <p class="text-sm text-slate-400 mb-6 line-clamp-2">Build smaller, faster, and secure desktop applications with web frontends.</p>
+                    </div>
+                    <div>
+                        <div class="flex items-center justify-between text-xs text-slate-400 mb-4 pb-4 border-b border-devBorder">
+                            <span class="flex items-center gap-1"><i class="fa-solid fa-circle text-orange-500 text-[10px]"></i> Rust</span>
+                            <span class="flex items-center gap-1"><i class="fa-regular fa-star text-amber-400"></i> 83.2k</span>
+                        </div>
+                        <div class="flex items-center justify-between">
+                            <span class="font-mono text-xs text-emerald-400 font-bold">$5.2k / $6k</span>
+                            <button class="px-3 py-1.5 text-xs font-semibold bg-indigo-600 hover:bg-indigo-500 text-white rounded-lg transition"><i class="fa-regular fa-heart"></i> Sponsor</button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Project 4 -->
+                <article class="project-card bg-devCard border border-devBorder rounded-xl p-6 flex flex-col justify-between hover:border-indigo-500/50 transition cursor-pointer" tabindex="0" role="button" aria-label="View project details">
+                    <div>
+                        <div class="flex items-center space-x-3 mb-4">
+                            <img src="https://avatars.githubusercontent.com/u/5429470?s=200&v=4" class="w-10 h-10 rounded-lg border border-devBorder" alt="Nuxt">
+                            <div>
+                                <h3 class="font-bold text-white hover:text-indigo-400 transition cursor-pointer">nuxt / nuxt</h3>
+                                <span class="text-xs text-slate-500">by @nuxt</span>
+                            </div>
+                        </div>
+                        <p class="text-sm text-slate-400 mb-6 line-clamp-2">The Intuitive Vue Framework for building fullstack web applications.</p>
+                    </div>
+                    <div>
+                        <div class="flex items-center justify-between text-xs text-slate-400 mb-4 pb-4 border-b border-devBorder">
+                            <span class="flex items-center gap-1"><i class="fa-solid fa-circle text-emerald-500 text-[10px]"></i> Vue / TS</span>
+                            <span class="flex items-center gap-1"><i class="fa-regular fa-star text-amber-400"></i> 52.8k</span>
+                        </div>
+                        <div class="flex items-center justify-between">
+                            <span class="font-mono text-xs text-emerald-400 font-bold">$9.8k / $12k</span>
+                            <button class="px-3 py-1.5 text-xs font-semibold bg-indigo-600 hover:bg-indigo-500 text-white rounded-lg transition"><i class="fa-regular fa-heart"></i> Sponsor</button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Project 5 -->
+                <article class="project-card bg-devCard border border-devBorder rounded-xl p-6 flex flex-col justify-between hover:border-indigo-500/50 transition cursor-pointer" tabindex="0" role="button" aria-label="View project details">
+                    <div>
+                        <div class="flex items-center space-x-3 mb-4">
+                            <img src="https://avatars.githubusercontent.com/u/23298448?s=200&v=4" class="w-10 h-10 rounded-lg border border-devBorder" alt="Vite">
+                            <div>
+                                <h3 class="font-bold text-white hover:text-indigo-400 transition cursor-pointer">vitejs / vite</h3>
+                                <span class="text-xs text-slate-500">by @yyx990803</span>
+                            </div>
+                        </div>
+                        <p class="text-sm text-slate-400 mb-6 line-clamp-2">Next generation frontend tooling. It's fast, modern, and lean.</p>
+                    </div>
+                    <div>
+                        <div class="flex items-center justify-between text-xs text-slate-400 mb-4 pb-4 border-b border-devBorder">
+                            <span class="flex items-center gap-1"><i class="fa-solid fa-circle text-yellow-400 text-[10px]"></i> JavaScript</span>
+                            <span class="flex items-center gap-1"><i class="fa-regular fa-star text-amber-400"></i> 68.9k</span>
+                        </div>
+                        <div class="flex items-center justify-between">
+                            <span class="font-mono text-xs text-emerald-400 font-bold">$14.0k / $15k</span>
+                            <button class="px-3 py-1.5 text-xs font-semibold bg-indigo-600 hover:bg-indigo-500 text-white rounded-lg transition"><i class="fa-regular fa-heart"></i> Sponsor</button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Project 6 -->
+                <article class="project-card bg-devCard border border-devBorder rounded-xl p-6 flex flex-col justify-between hover:border-indigo-500/50 transition cursor-pointer" tabindex="0" role="button" aria-label="View project details">
+                    <div>
+                        <div class="flex items-center space-x-3 mb-4">
+                            <img src="https://avatars.githubusercontent.com/u/52199153?s=200&v=4" class="w-10 h-10 rounded-lg border border-devBorder" alt="Zig">
+                            <div>
+                                <h3 class="font-bold text-white hover:text-indigo-400 transition cursor-pointer">ziglang / zig</h3>
+                                <span class="text-xs text-slate-500">by @andrewrk</span>
+                            </div>
+                        </div>
+                        <p class="text-sm text-slate-400 mb-6 line-clamp-2">General-purpose programming language and toolchain for robust software.</p>
+                    </div>
+                    <div>
+                        <div class="flex items-center justify-between text-xs text-slate-400 mb-4 pb-4 border-b border-devBorder">
+                            <span class="flex items-center gap-1"><i class="fa-solid fa-circle text-amber-600 text-[10px]"></i> Zig</span>
+                            <span class="flex items-center gap-1"><i class="fa-regular fa-star text-amber-400"></i> 33.4k</span>
+                        </div>
+                        <div class="flex items-center justify-between">
+                            <span class="font-mono text-xs text-emerald-400 font-bold">$18.2k / $20k</span>
+                            <button class="px-3 py-1.5 text-xs font-semibold bg-indigo-600 hover:bg-indigo-500 text-white rounded-lg transition"><i class="fa-regular fa-heart"></i> Sponsor</button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Project 7 -->
+                <article class="project-card bg-devCard border border-devBorder rounded-xl p-6 flex flex-col justify-between hover:border-indigo-500/50 transition cursor-pointer" tabindex="0" role="button" aria-label="View project details">
+                    <div>
+                        <div class="flex items-center space-x-3 mb-4">
+                            <img src="https://avatars.githubusercontent.com/u/6154722?s=200&v=4" class="w-10 h-10 rounded-lg border border-devBorder" alt="Microsoft">
+                            <div>
+                                <h3 class="font-bold text-white hover:text-indigo-400 transition cursor-pointer">microsoft / playwright</h3>
+                                <span class="text-xs text-slate-500">by @microsoft</span>
+                            </div>
+                        </div>
+                        <p class="text-sm text-slate-400 mb-6 line-clamp-2">Playwright is a framework for Web Testing and Automation.</p>
+                    </div>
+                    <div>
+                        <div class="flex items-center justify-between text-xs text-slate-400 mb-4 pb-4 border-b border-devBorder">
+                            <span class="flex items-center gap-1"><i class="fa-solid fa-circle text-blue-500 text-[10px]"></i> TypeScript</span>
+                            <span class="flex items-center gap-1"><i class="fa-regular fa-star text-amber-400"></i> 60.5k</span>
+                        </div>
+                        <div class="flex items-center justify-between">
+                            <span class="font-mono text-xs text-emerald-400 font-bold">$4.0k / $5k</span>
+                            <button class="px-3 py-1.5 text-xs font-semibold bg-indigo-600 hover:bg-indigo-500 text-white rounded-lg transition"><i class="fa-regular fa-heart"></i> Sponsor</button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Project 8 -->
+                <article class="project-card bg-devCard border border-devBorder rounded-xl p-6 flex flex-col justify-between hover:border-indigo-500/50 transition cursor-pointer" tabindex="0" role="button" aria-label="View project details">
+                    <div>
+                        <div class="flex items-center space-x-3 mb-4">
+                            <img src="https://avatars.githubusercontent.com/u/18385317?s=200&v=4" class="w-10 h-10 rounded-lg border border-devBorder" alt="Bun">
+                            <div>
+                                <h3 class="font-bold text-white hover:text-indigo-400 transition cursor-pointer">oven-sh / bun</h3>
+                                <span class="text-xs text-slate-500">by @JarredSumner</span>
+                            </div>
+                        </div>
+                        <p class="text-sm text-slate-400 mb-6 line-clamp-2">Incredibly fast JavaScript runtime, bundler, test runner, and package manager.</p>
+                    </div>
+                    <div>
+                        <div class="flex items-center justify-between text-xs text-slate-400 mb-4 pb-4 border-b border-devBorder">
+                            <span class="flex items-center gap-1"><i class="fa-solid fa-circle text-amber-600 text-[10px]"></i> Zig / C++</span>
+                            <span class="flex items-center gap-1"><i class="fa-regular fa-star text-amber-400"></i> 72.0k</span>
+                        </div>
+                        <div class="flex items-center justify-between">
+                            <span class="font-mono text-xs text-emerald-400 font-bold">$22.5k / $25k</span>
+                            <button class="px-3 py-1.5 text-xs font-semibold bg-indigo-600 hover:bg-indigo-500 text-white rounded-lg transition"><i class="fa-regular fa-heart"></i> Sponsor</button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Project 9 -->
+                <article class="project-card bg-devCard border border-devBorder rounded-xl p-6 flex flex-col justify-between hover:border-indigo-500/50 transition cursor-pointer" tabindex="0" role="button" aria-label="View project details">
+                    <div>
+                        <div class="flex items-center space-x-3 mb-4">
+                            <img src="https://avatars.githubusercontent.com/u/70910?s=200&v=4" class="w-10 h-10 rounded-lg border border-devBorder" alt="Gin">
+                            <div>
+                                <h3 class="font-bold text-white hover:text-indigo-400 transition cursor-pointer">gin-gonic / gin</h3>
+                                <span class="text-xs text-slate-500">by @appleboy</span>
+                            </div>
+                        </div>
+                        <p class="text-sm text-slate-400 mb-6 line-clamp-2">Gin is an HTTP web framework written in Go (Golang). Features high performance.</p>
+                    </div>
+                    <div>
+                        <div class="flex items-center justify-between text-xs text-slate-400 mb-4 pb-4 border-b border-devBorder">
+                            <span class="flex items-center gap-1"><i class="fa-solid fa-circle text-cyan-400 text-[10px]"></i> Go</span>
+                            <span class="flex items-center gap-1"><i class="fa-regular fa-star text-amber-400"></i> 76.8k</span>
+                        </div>
+                        <div class="flex items-center justify-between">
+                            <span class="font-mono text-xs text-emerald-400 font-bold">$3.1k / $4k</span>
+                            <button class="px-3 py-1.5 text-xs font-semibold bg-indigo-600 hover:bg-indigo-500 text-white rounded-lg transition"><i class="fa-regular fa-heart"></i> Sponsor</button>
+                        </div>
+                    </div>
+                </article>
+
+            </div>
+            <div id="projectEmptyState" class="hidden rounded-xl border border-dashed border-devBorder p-10 text-center text-sm text-slate-500">No projects match your search. Try another keyword or filter.</div>
+        </section>
+
+        <!-- TRENDING PROJECTS: generated from the existing featured project cards -->
+        <section id="trending" class="space-y-6">
+            <div class="flex items-end justify-between border-b border-devBorder pb-5">
+                <div><h2 class="text-2xl font-bold text-white flex items-center gap-2"><i class="fa-solid fa-arrow-trend-up text-emerald-400"></i> Trending Projects</h2><p class="text-sm text-slate-400 mt-1">Popular picks from the featured repositories above.</p></div>
+                <a href="#projects" class="text-xs font-semibold text-indigo-400 hover:text-indigo-300">Browse all projects <i class="fa-solid fa-arrow-right ml-1"></i></a>
+            </div>
+            <div id="trendingGrid" class="grid grid-cols-1 md:grid-cols-3 gap-4"></div>
+        </section>
+
+        <!-- SECTION 2: 24 TOP EXPERTS & MAINTAINERS -->
+        <section id="experts" class="space-y-8">
+            <div class="border-b border-devBorder pb-6">
+                <h2 class="text-2xl font-bold text-white flex items-center gap-2">
+                    <i class="fa-solid fa-user-astronaut text-indigo-400"></i>
+                    Top System Experts & Maintainers (24 Specialists)
+                </h2>
+                <p class="text-sm text-slate-400">Top contributors, architects, and open-source sponsors across the globe.</p>
+            </div>
+
+            <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-6 gap-4">
+                
+                <!-- Expert 1 -->
+                <article class="expert-card bg-devCard border border-devBorder rounded-xl p-4 flex flex-col items-center text-center hover:border-indigo-500/50 transition cursor-pointer" tabindex="0" role="button" aria-label="View developer profile">
+                    <img src="https://avatars.githubusercontent.com/u/1324200?v=4" class="w-12 h-12 rounded-full border border-devBorder mb-2" alt="Evan You">
+                    <span class="text-xs font-bold text-white truncate w-full">Evan You</span>
+                    <span class="text-[10px] text-slate-500">Vue / Vite Creator</span>
+                    <span class="mt-2 text-[10px] bg-indigo-500/10 text-indigo-400 px-2 py-0.5 rounded border border-indigo-500/20">Architect</span>
+                </article>
+
+                <!-- Expert 2 -->
+                <article class="expert-card bg-devCard border border-devBorder rounded-xl p-4 flex flex-col items-center text-center hover:border-indigo-500/50 transition cursor-pointer" tabindex="0" role="button" aria-label="View developer profile">
+                    <img src="https://avatars.githubusercontent.com/u/1023708?v=4" class="w-12 h-12 rounded-full border border-devBorder mb-2" alt="Sebastien">
+                    <span class="text-xs font-bold text-white truncate w-full">Sébastien Chopin</span>
+                    <span class="text-[10px] text-slate-500">NuxtJS Lead</span>
+                    <span class="mt-2 text-[10px] bg-indigo-500/10 text-indigo-400 px-2 py-0.5 rounded border border-indigo-500/20">Full-Stack</span>
+                </article>
+
+                <!-- Expert 3 -->
+                <article class="expert-card bg-devCard border border-devBorder rounded-xl p-4 flex flex-col items-center text-center hover:border-indigo-500/50 transition cursor-pointer" tabindex="0" role="button" aria-label="View developer profile">
+                    <img src="https://avatars.githubusercontent.com/u/1324220?v=4" class="w-12 h-12 rounded-full border border-devBorder mb-2" alt="Shadcn">
+                    <span class="text-xs font-bold text-white truncate w-full">shadcn</span>
+                    <span class="text-[10px] text-slate-500">UI System Architect</span>
+                    <span class="mt-2 text-[10px] bg-indigo-500/10 text-indigo-400 px-2 py-0.5 rounded border border-indigo-500/20">Design Systems</span>
+                </article>
+
+                <!-- Expert 4 -->
+                <article class="expert-card bg-devCard border border-devBorder rounded-xl p-4 flex flex-col items-center text-center hover:border-indigo-500/50 transition cursor-pointer" tabindex="0" role="button" aria-label="View developer profile">
+                    <img src="https://avatars.githubusercontent.com/u/1192452?v=4" class="w-12 h-12 rounded-full border border-devBorder mb-2" alt="Tiangolo">
+                    <span class="text-xs font-bold text-white truncate w-full">Sebastián Ramírez</span>
+                    <span class="text-[10px] text-slate-500">FastAPI Creator</span>
+                    <span class="mt-2 text-[10px] bg-indigo-500/10 text-indigo-400 px-2 py-0.5 rounded border border-indigo-500/20">Backend Lead</span>
+                </article>
+
+                <!-- Expert 5 -->
+                <article class="expert-card bg-devCard border border-devBorder rounded-xl p-4 flex flex-col items-center text-center hover:border-indigo-500/50 transition cursor-pointer" tabindex="0" role="button" aria-label="View developer profile">
+                    <img src="https://avatars.githubusercontent.com/u/1062408?v=4" class="w-12 h-12 rounded-full border border-devBorder mb-2" alt="Andrew Kelley">
+                    <span class="text-xs font-bold text-white truncate w-full">Andrew Kelley</span>
+                    <span class="text-[10px] text-slate-500">Zig Language Lead</span>
+                    <span class="mt-2 text-[10px] bg-indigo-500/10 text-indigo-400 px-2 py-0.5 rounded border border-indigo-500/20">Systems Programming</span>
+                </article>
+
+                <!-- Expert 6 -->
+                <article class="expert-card bg-devCard border border-devBorder rounded-xl p-4 flex flex-col items-center text-center hover:border-indigo-500/50 transition cursor-pointer" tabindex="0" role="button" aria-label="View developer profile">
+                    <img src="https://avatars.githubusercontent.com/u/3282211?v=4" class="w-12 h-12 rounded-full border border-devBorder mb-2" alt="Jarred Sumner">
+                    <span class="text-xs font-bold text-white truncate w-full">Jarred Sumner</span>
+                    <span class="text-[10px] text-slate-500">Bun Creator</span>
+                    <span class="mt-2 text-[10px] bg-indigo-500/10 text-indigo-400 px-2 py-0.5 rounded border border-indigo-500/20">Runtime Core</span>
+                </article>
+
+                <!-- Expert 7 -->
+                <article class="expert-card bg-devCard border border-devBorder rounded-xl p-4 flex flex-col items-center text-center hover:border-indigo-500/50 transition cursor-pointer" tabindex="0" role="button" aria-label="View developer profile">
+                    <img src="https://avatars.githubusercontent.com/u/1208930?v=4" class="w-12 h-12 rounded-full border border-devBorder mb-2" alt="Guillermo Rauch">
+                    <span class="text-xs font-bold text-white truncate w-full">Guillermo Rauch</span>
+                    <span class="text-[10px] text-slate-500">Vercel CEO</span>
+                    <span class="mt-2 text-[10px] bg-indigo-500/10 text-indigo-400 px-2 py-0.5 rounded border border-indigo-500/20">Cloud Infra</span>
+                </article>
+
+                <!-- Expert 8 -->
+                <article class="expert-card bg-devCard border border-devBorder rounded-xl p-4 flex flex-col items-center text-center hover:border-indigo-500/50 transition cursor-pointer" tabindex="0" role="button" aria-label="View developer profile">
+                    <img src="https://avatars.githubusercontent.com/u/235378?v=4" class="w-12 h-12 rounded-full border border-devBorder mb-2" alt="Dominik Dorfmeister">
+                    <span class="text-xs font-bold text-white truncate w-full">Dominik Dorfmeister</span>
+                    <span class="text-[10px] text-slate-500">TanStack Maintainer</span>
+                    <span class="mt-2 text-[10px] bg-indigo-500/10 text-indigo-400 px-2 py-0.5 rounded border border-indigo-500/20">Data State</span>
+                </article>
+
+                <!-- Expert 9 -->
+                <article class="expert-card bg-devCard border border-devBorder rounded-xl p-4 flex flex-col items-center text-center hover:border-indigo-500/50 transition cursor-pointer" tabindex="0" role="button" aria-label="View developer profile">
+                    <img src="https://avatars.githubusercontent.com/u/8000000?v=4" class="w-12 h-12 rounded-full border border-devBorder mb-2" alt="Sindre Sorhus">
+                    <span class="text-xs font-bold text-white truncate w-full">Sindre Sorhus</span>
+                    <span class="text-[10px] text-slate-500">Prolific OSS Dev</span>
+                    <span class="mt-2 text-[10px] bg-indigo-500/10 text-indigo-400 px-2 py-0.5 rounded border border-indigo-500/20">Node Ecosystem</span>
+                </article>
+
+                <!-- Expert 10 -->
+                <article class="expert-card bg-devCard border border-devBorder rounded-xl p-4 flex flex-col items-center text-center hover:border-indigo-500/50 transition cursor-pointer" tabindex="0" role="button" aria-label="View developer profile">
+                    <img src="https://avatars.githubusercontent.com/u/613324?v=4" class="w-12 h-12 rounded-full border border-devBorder mb-2" alt="Rich Harris">
+                    <span class="text-xs font-bold text-white truncate w-full">Rich Harris</span>
+                    <span class="text-[10px] text-slate-500">Svelte Creator</span>
+                    <span class="mt-2 text-[10px] bg-indigo-500/10 text-indigo-400 px-2 py-0.5 rounded border border-indigo-500/20">Compiler Tech</span>
+                </article>
+
+                <!-- Expert 11 -->
+                <article class="expert-card bg-devCard border border-devBorder rounded-xl p-4 flex flex-col items-center text-center hover:border-indigo-500/50 transition cursor-pointer" tabindex="0" role="button" aria-label="View developer profile">
+                    <img src="https://avatars.githubusercontent.com/u/4521783?v=4" class="w-12 h-12 rounded-full border border-devBorder mb-2" alt="Taylor Otwell">
+                    <span class="text-xs font-bold text-white truncate w-full">Taylor Otwell</span>
+                    <span class="text-[10px] text-slate-500">Laravel Creator</span>
+                    <span class="mt-2 text-[10px] bg-indigo-500/10 text-indigo-400 px-2 py-0.5 rounded border border-indigo-500/20">PHP Systems</span>
+                </article>
+
+                <!-- Expert 12 -->
+                <article class="expert-card bg-devCard border border-devBorder rounded-xl p-4 flex flex-col items-center text-center hover:border-indigo-500/50 transition cursor-pointer" tabindex="0" role="button" aria-label="View developer profile">
+                    <img src="https://avatars.githubusercontent.com/u/17822?v=4" class="w-12 h-12 rounded-full border border-devBorder mb-2" alt="Mitchell Hashimoto">
+                    <span class="text-xs font-bold text-white truncate w-full">Mitchell Hashimoto</span>
+                    <span class="text-[10px] text-slate-500">HashiCorp Co-founder</span>
+                    <span class="mt-2 text-[10px] bg-indigo-500/10 text-indigo-400 px-2 py-0.5 rounded border border-indigo-500/20">DevOps / Zig</span>
+                </article>
+
+                <!-- Expert 13 -->
+                <article class="expert-card bg-devCard border border-devBorder rounded-xl p-4 flex flex-col items-center text-center hover:border-indigo-500/50 transition cursor-pointer" tabindex="0" role="button" aria-label="View developer profile">
+                    <img src="https://avatars.githubusercontent.com/u/190823?v=4" class="w-12 h-12 rounded-full border border-devBorder mb-2" alt="Matz">
+                    <span class="text-xs font-bold text-white truncate w-full">Yukihiro Matsumoto</span>
+                    <span class="text-[10px] text-slate-500">Ruby Creator</span>
+                    <span class="mt-2 text-[10px] bg-indigo-500/10 text-indigo-400 px-2 py-0.5 rounded border border-indigo-500/20">Lang Design</span>
+                </article>
+
+                <!-- Expert 14 -->
+                <article class="expert-card bg-devCard border border-devBorder rounded-xl p-4 flex flex-col items-center text-center hover:border-indigo-500/50 transition cursor-pointer" tabindex="0" role="button" aria-label="View developer profile">
+                    <img src="https://avatars.githubusercontent.com/u/1121113?v=4" class="w-12 h-12 rounded-full border border-devBorder mb-2" alt="Linus Torvalds">
+                    <span class="text-xs font-bold text-white truncate w-full">Linus Torvalds</span>
+                    <span class="text-[10px] text-slate-500">Linux & Git Creator</span>
+                    <span class="mt-2 text-[10px] bg-indigo-500/10 text-indigo-400 px-2 py-0.5 rounded border border-indigo-500/20">Kernel Architecture</span>
+                </article>
+
+                <!-- Expert 15 -->
+                <article class="expert-card bg-devCard border border-devBorder rounded-xl p-4 flex flex-col items-center text-center hover:border-indigo-500/50 transition cursor-pointer" tabindex="0" role="button" aria-label="View developer profile">
+                    <img src="https://avatars.githubusercontent.com/u/15000?v=4" class="w-12 h-12 rounded-full border border-devBorder mb-2" alt="Tanner Linsley">
+                    <span class="text-xs font-bold text-white truncate w-full">Tanner Linsley</span>
+                    <span class="text-[10px] text-slate-500">TanStack Creator</span>
+                    <span class="mt-2 text-[10px] bg-indigo-500/10 text-indigo-400 px-2 py-0.5 rounded border border-indigo-500/20">Frontend Infra</span>
+                </article>
+
+                <!-- Expert 16 -->
+                <article class="expert-card bg-devCard border border-devBorder rounded-xl p-4 flex flex-col items-center text-center hover:border-indigo-500/50 transition cursor-pointer" tabindex="0" role="button" aria-label="View developer profile">
+                    <img src="https://avatars.githubusercontent.com/u/212829?v=4" class="w-12 h-12 rounded-full border border-devBorder mb-2" alt="Dan Abramov">
+                    <span class="text-xs font-bold text-white truncate w-full">Dan Abramov</span>
+                    <span class="text-[10px] text-slate-500">Redux / React Core</span>
+                    <span class="mt-2 text-[10px] bg-indigo-500/10 text-indigo-400 px-2 py-0.5 rounded border border-indigo-500/20">UI Architecture</span>
+                </article>
+
+                <!-- Expert 17 -->
+                <article class="expert-card bg-devCard border border-devBorder rounded-xl p-4 flex flex-col items-center text-center hover:border-indigo-500/50 transition cursor-pointer" tabindex="0" role="button" aria-label="View developer profile">
+                    <img src="https://avatars.githubusercontent.com/u/367?v=4" class="w-12 h-12 rounded-full border border-devBorder mb-2" alt="Paul Irish">
+                    <span class="text-xs font-bold text-white truncate w-full">Paul Irish</span>
+                    <span class="text-[10px] text-slate-500">Chrome DevTools</span>
+                    <span class="mt-2 text-[10px] bg-indigo-500/10 text-indigo-400 px-2 py-0.5 rounded border border-indigo-500/20">Web Performance</span>
+                </article>
+
+                <!-- Expert 18 -->
+                <article class="expert-card bg-devCard border border-devBorder rounded-xl p-4 flex flex-col items-center text-center hover:border-indigo-500/50 transition cursor-pointer" tabindex="0" role="button" aria-label="View developer profile">
+                    <img src="https://avatars.githubusercontent.com/u/100000?v=4" class="w-12 h-12 rounded-full border border-devBorder mb-2" alt="Alex Grayson">
+                    <span class="text-xs font-bold text-white truncate w-full">Alex Grayson</span>
+                    <span class="text-[10px] text-slate-500">Systems Architect</span>
+                    <span class="mt-2 text-[10px] bg-emerald-500/10 text-emerald-400 px-2 py-0.5 rounded border border-emerald-500/20">Lead Builder</span>
+                </article>
+
+                <!-- Expert 19 -->
+                <article class="expert-card bg-devCard border border-devBorder rounded-xl p-4 flex flex-col items-center text-center hover:border-indigo-500/50 transition cursor-pointer" tabindex="0" role="button" aria-label="View developer profile">
+                    <img src="https://github.com/kentcdodds.png" class="w-12 h-12 rounded-full border border-devBorder mb-2" alt="Kent C. Dodds">
+                    <span class="text-xs font-bold text-white truncate w-full">Kent C. Dodds</span>
+                    <span class="text-[10px] text-slate-500">React Educator & OSS</span>
+                    <span class="mt-2 text-[10px] bg-indigo-500/10 text-indigo-400 px-2 py-0.5 rounded border border-indigo-500/20">React Ecosystem</span>
+                </article>
+
+                <!-- Expert 20 -->
+                <article class="expert-card bg-devCard border border-devBorder rounded-xl p-4 flex flex-col items-center text-center hover:border-indigo-500/50 transition cursor-pointer" tabindex="0" role="button" aria-label="View developer profile">
+                    <img src="https://github.com/joshwcomeau.png" class="w-12 h-12 rounded-full border border-devBorder mb-2" alt="Josh Comeau">
+                    <span class="text-xs font-bold text-white truncate w-full">Josh Comeau</span>
+                    <span class="text-[10px] text-slate-500">Frontend Educator</span>
+                    <span class="mt-2 text-[10px] bg-indigo-500/10 text-indigo-400 px-2 py-0.5 rounded border border-indigo-500/20">CSS & Animation</span>
+                </article>
+
+                <!-- Expert 21 -->
+                <article class="expert-card bg-devCard border border-devBorder rounded-xl p-4 flex flex-col items-center text-center hover:border-indigo-500/50 transition cursor-pointer" tabindex="0" role="button" aria-label="View developer profile">
+                    <img src="https://github.com/cassidoo.png" class="w-12 h-12 rounded-full border border-devBorder mb-2" alt="Cassidy Williams">
+                    <span class="text-xs font-bold text-white truncate w-full">Cassidy Williams</span>
+                    <span class="text-[10px] text-slate-500">Developer Advocate</span>
+                    <span class="mt-2 text-[10px] bg-indigo-500/10 text-indigo-400 px-2 py-0.5 rounded border border-indigo-500/20">Developer Community</span>
+                </article>
+
+                <!-- Expert 22 -->
+                <article class="expert-card bg-devCard border border-devBorder rounded-xl p-4 flex flex-col items-center text-center hover:border-indigo-500/50 transition cursor-pointer" tabindex="0" role="button" aria-label="View developer profile">
+                    <img src="https://github.com/addyosmani.png" class="w-12 h-12 rounded-full border border-devBorder mb-2" alt="Addy Osmani">
+                    <span class="text-xs font-bold text-white truncate w-full">Addy Osmani</span>
+                    <span class="text-[10px] text-slate-500">Chrome & Web Platform</span>
+                    <span class="mt-2 text-[10px] bg-indigo-500/10 text-indigo-400 px-2 py-0.5 rounded border border-indigo-500/20">Web Performance</span>
+                </article>
+
+                <!-- Expert 23 -->
+                <article class="expert-card bg-devCard border border-devBorder rounded-xl p-4 flex flex-col items-center text-center hover:border-indigo-500/50 transition cursor-pointer" tabindex="0" role="button" aria-label="View developer profile">
+                    <img src="https://github.com/kelseyhightower.png" class="w-12 h-12 rounded-full border border-devBorder mb-2" alt="Kelsey Hightower">
+                    <span class="text-xs font-bold text-white truncate w-full">Kelsey Hightower</span>
+                    <span class="text-[10px] text-slate-500">Cloud Native Advocate</span>
+                    <span class="mt-2 text-[10px] bg-indigo-500/10 text-indigo-400 px-2 py-0.5 rounded border border-indigo-500/20">Kubernetes & Cloud</span>
+                </article>
+
+                <!-- Expert 24 -->
+                <article class="expert-card bg-devCard border border-devBorder rounded-xl p-4 flex flex-col items-center text-center hover:border-indigo-500/50 transition cursor-pointer" tabindex="0" role="button" aria-label="View developer profile">
+                    <img src="https://github.com/t3dotgg.png" class="w-12 h-12 rounded-full border border-devBorder mb-2" alt="Theo Browne">
+                    <span class="text-xs font-bold text-white truncate w-full">Theo Browne</span>
+                    <span class="text-[10px] text-slate-500">Software Engineer & Creator</span>
+                    <span class="mt-2 text-[10px] bg-indigo-500/10 text-indigo-400 px-2 py-0.5 rounded border border-indigo-500/20">Full-Stack Development</span>
+                </article>
+
+            </div>
+            <div class="flex justify-center pt-2"><button id="loadMoreExperts" class="rounded-lg border border-devBorder bg-devCard px-5 py-2.5 text-sm font-semibold text-slate-300 hover:border-indigo-500/50 hover:text-white transition">Load more experts <i class="fa-solid fa-chevron-down ml-2 text-xs"></i></button></div>
+        
+        </section>
+
+    </main>
+
+    <!-- Custom Three-Column Project Footer -->
+    <footer class="realm-footer">
+        <div class="footer-project"><span class="footer-name">DevSponsors</span><span class="footer-copyright">&copy; 2026. All rights reserved.</span></div>
+        <div class="footer-credit">DESIGNED &amp; DEVELOPED BY <span class="footer-author">SINA REZAEI</span></div>
+        <div class="footer-brands">
+            <a href="https://starvixdev.github.io/" target="_blank" rel="noopener noreferrer">STARVIXDEV</a>
+            <span class="footer-divider">✦</span>
+            <a href="https://starvixhub.github.io/" target="_blank" rel="noopener noreferrer">STARVIXHUB</a>
+        </div>
+    </footer>
+
+    <!-- Reusable details modal -->
+    <div id="detailsModal" class="fixed inset-0 z-[100] hidden items-center justify-center bg-black/75 p-4 backdrop-blur-sm" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+        <div class="modal-panel relative w-full max-w-xl rounded-2xl border border-devBorder bg-devCard p-6 shadow-2xl">
+            <button id="closeModal" class="absolute right-4 top-4 flex h-9 w-9 items-center justify-center rounded-lg border border-devBorder text-slate-400 hover:text-white" aria-label="Close dialog"><i class="fa-solid fa-xmark"></i></button>
+            <div id="modalContent" class="pr-8"></div>
+        </div>
+    </div>
+    <div id="toastMessage" class="fixed bottom-5 left-1/2 z-[120] hidden -translate-x-1/2 rounded-lg border border-devBorder bg-slate-900 px-4 py-3 text-sm text-white shadow-xl" role="status"></div>
+
+    <style>
+        .realm-footer{margin-top:auto;display:grid;grid-template-columns:1fr 1fr 1fr;align-items:center;gap:24px;padding:28px max(24px,calc((100vw - 1280px)/2));border-top:1px solid #1f2937;background:#0b0f19;color:#94a3b8;font-size:11px;letter-spacing:.04em}
+        .footer-project,.footer-credit,.footer-brands{display:flex;align-items:center;gap:8px}
+        .footer-project{flex-direction:column;align-items:flex-start;gap:5px}.footer-name{font-size:13px;font-weight:800;letter-spacing:.08em;color:#e2e8f0}.footer-copyright{color:#64748b;font-size:10px}
+        .footer-credit{justify-content:center;flex-wrap:wrap;color:#64748b;font-weight:700;letter-spacing:.12em}.footer-author{color:#e2e8f0;white-space:nowrap}
+        .footer-brands{justify-content:flex-end;gap:12px;font-weight:800;letter-spacing:.1em}.footer-brands a{color:#a5b4fc;transition:color .2s}.footer-brands a:hover{color:#fff}.footer-divider{color:#64748b}
+        .project-card:focus-visible,.expert-card:focus-visible,button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid #818cf8;outline-offset:3px}
+        .filter-control{min-height:38px}.modal-panel{max-height:min(80vh,700px);overflow-y:auto}.modal-kicker{color:#818cf8;font-size:10px;font-weight:800;letter-spacing:.16em;text-transform:uppercase}
+        @media(max-width:767px){.realm-footer{grid-template-columns:1fr;text-align:center;gap:18px;padding:26px 20px}.footer-project,.footer-credit,.footer-brands{justify-content:center;align-items:center}.footer-project{align-items:center}.footer-brands{flex-wrap:wrap}.mobile-menu a{padding:7px 0}}
+    </style>
+    <script>
+    document.addEventListener('DOMContentLoaded', () => {
+        const projectGrid = document.getElementById('projectGrid');
+        const projectCards = [...document.querySelectorAll('.project-card')];
+        const expertCards = [...document.querySelectorAll('.expert-card')];
+        const searchInput = document.getElementById('globalSearch');
+        const languageFilter = document.getElementById('languageFilter');
+        const projectSort = document.getElementById('projectSort');
+        const modal = document.getElementById('detailsModal');
+        const modalContent = document.getElementById('modalContent');
+        const toast = document.getElementById('toastMessage');
+        let visibleExperts = 18;
+        let toastTimer;
+
+        const cleanText = el => el.innerText.replace(/\s+/g, ' ').trim();
+        const showToast = message => {
+            toast.textContent = message; toast.classList.remove('hidden');
+            clearTimeout(toastTimer); toastTimer = setTimeout(() => toast.classList.add('hidden'), 2300);
+        };
+        const openModal = html => { modalContent.innerHTML = html; modal.classList.remove('hidden'); modal.classList.add('flex'); document.body.style.overflow = 'hidden'; };
+        const closeModal = () => { modal.classList.add('hidden'); modal.classList.remove('flex'); document.body.style.overflow = ''; };
+        document.getElementById('closeModal').addEventListener('click', closeModal);
+        modal.addEventListener('click', e => { if (e.target === modal) closeModal(); });
+        document.addEventListener('keydown', e => { if (e.key === 'Escape') closeModal(); });
+
+        function getProjectLanguage(card){ return card.querySelector('.text-xs.text-slate-400 span')?.textContent.trim() || ''; }
+        function applyProjectControls(){
+            const query = (searchInput.value || '').toLowerCase().trim();
+            const language = languageFilter.value;
+            const sort = projectSort.value;
+            let filtered = projectCards.filter(card => {
+                const matchesQuery = cleanText(card).toLowerCase().includes(query);
+                const cardLanguage = getProjectLanguage(card);
+                const matchesLanguage = language === 'all' || cardLanguage === language;
+                return matchesQuery && matchesLanguage;
+            });
+            if(sort === 'name') filtered.sort((a,b) => cleanText(a.querySelector('h3')).localeCompare(cleanText(b.querySelector('h3'))));
+            if(sort === 'stars') filtered.sort((a,b) => parseFloat((b.innerText.match(/[\d.]+k/i)||['0'])[0]) - parseFloat((a.innerText.match(/[\d.]+k/i)||['0'])[0]));
+            if(sort === 'funding') filtered.sort((a,b) => {
+                const pct = card => { const m=card.innerText.match(/\$(\d+(?:\.\d+)?)k\s*\/\s*\$(\d+(?:\.\d+)?)k/i); return m ? Number(m[1])/Number(m[2]) : 0; };
+                return pct(b)-pct(a);
+            });
+            projectCards.forEach(card => card.classList.add('hidden'));
+            filtered.forEach(card => { card.classList.remove('hidden'); projectGrid.appendChild(card); });
+            document.getElementById('projectResultCount').textContent = `Showing ${filtered.length} of ${projectCards.length} featured projects`;
+            document.getElementById('projectEmptyState').classList.toggle('hidden', filtered.length !== 0);
+        }
+        searchInput.addEventListener('input', () => { applyProjectControls(); applyExpertSearch(); });
+        languageFilter.addEventListener('change', applyProjectControls);
+        projectSort.addEventListener('change', applyProjectControls);
+
+        function applyExpertSearch(){
+            const query=(searchInput.value||'').toLowerCase().trim();
+            expertCards.forEach((card,index)=>{
+                const matches=cleanText(card).toLowerCase().includes(query);
+                card.classList.toggle('hidden', !matches || (query==='' && index>=visibleExperts));
+            });
+            const button=document.getElementById('loadMoreExperts');
+            const matching=expertCards.filter(card=>cleanText(card).toLowerCase().includes(query)).length;
+            button.classList.toggle('hidden', query!=='' || visibleExperts>=expertCards.length);
+            button.textContent = `Load ${Math.min(6,expertCards.length-visibleExperts)} more experts`;
+            if(query!=='') button.classList.add('hidden');
+        }
+        document.getElementById('loadMoreExperts').addEventListener('click',()=>{visibleExperts=Math.min(visibleExperts+6,expertCards.length);applyExpertSearch();});
+
+        function showProjectDetails(card){
+            const title=card.querySelector('h3')?.textContent.trim()||'Project details';
+            const owner=card.querySelector('.text-xs.text-slate-500')?.textContent.trim()||'';
+            const description=card.querySelector('p')?.textContent.trim()||'';
+            const language=getProjectLanguage(card);
+            const metrics=card.querySelector('.border-b')?.innerText.trim().replace(/\n/g,' · ')||'';
+            const funding=card.querySelector('.font-mono')?.textContent.trim()||'';
+            modalContent.innerHTML=`<span class="modal-kicker">Featured repository</span><h3 id="modalTitle" class="mt-3 text-2xl font-bold text-white">${title}</h3><p class="mt-1 text-sm text-slate-500">${owner}</p><p class="mt-5 text-sm leading-6 text-slate-300">${description}</p><div class="mt-5 grid grid-cols-2 gap-3"><div class="rounded-lg border border-devBorder bg-slate-900/50 p-3"><span class="text-xs text-slate-500">Primary language</span><p class="mt-1 font-semibold text-white">${language}</p></div><div class="rounded-lg border border-devBorder bg-slate-900/50 p-3"><span class="text-xs text-slate-500">Repository stats</span><p class="mt-1 font-semibold text-white">${metrics}</p></div></div><div class="mt-4 rounded-lg border border-devBorder p-3"><span class="text-xs text-slate-500">Displayed funding goal</span><p class="mt-1 font-mono font-bold text-emerald-400">${funding}</p></div><p class="mt-4 text-xs text-slate-500">Showcase preview. Figures are displayed as provided in this demo.</p>`;
+            openModal(modalContent.innerHTML);
+        }
+        projectCards.forEach(card=>{card.addEventListener('click',()=>showProjectDetails(card));card.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();showProjectDetails(card);}});});
+        expertCards.forEach(card=>{
+            const show=()=>{const name=card.querySelector('span.text-xs')?.textContent.trim()||'Developer';const role=card.querySelector('span.text-slate-500')?.textContent.trim()||'';const specialty=card.querySelector('span.mt-2')?.textContent.trim()||'';const avatar=card.querySelector('img')?.src||'';openModal(`<span class="modal-kicker">Maintainer profile</span><div class="mt-4 flex items-center gap-4"><img src="${avatar}" alt="" class="h-16 w-16 rounded-full border border-devBorder"><div><h3 id="modalTitle" class="text-xl font-bold text-white">${name}</h3><p class="mt-1 text-sm text-slate-400">${role}</p></div></div><div class="mt-5 rounded-lg border border-devBorder bg-slate-900/50 p-4"><span class="text-xs text-slate-500">Focus area</span><p class="mt-1 font-semibold text-indigo-300">${specialty}</p></div><p class="mt-4 text-xs text-slate-500">Profile preview based on the information shown in this showcase.</p>`);};
+            card.addEventListener('click',show);card.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();show();}});
+        });
+
+        // Trending cards are selected from the existing repository cards; no figures are rewritten.
+        const topProjects=[...projectCards].sort((a,b)=>parseFloat((b.innerText.match(/[\d.]+k/i)||['0'])[0])-parseFloat((a.innerText.match(/[\d.]+k/i)||['0'])[0])).slice(0,3);
+        const trendingGrid=document.getElementById('trendingGrid');
+        topProjects.forEach((card,index)=>{
+            const title=card.querySelector('h3')?.textContent.trim()||'Featured project';
+            const owner=card.querySelector('.text-xs.text-slate-500')?.textContent.trim()||'';
+            const stats=card.querySelector('.border-b')?.innerText.trim().replace(/\n/g,' · ')||'';
+            const item=document.createElement('button');item.type='button';item.className='text-left rounded-xl border border-devBorder bg-devCard p-5 hover:border-indigo-500/50 transition';
+            item.innerHTML=`<div class="flex items-center justify-between"><span class="text-[10px] font-bold uppercase tracking-[.16em] text-emerald-400">Trending pick 0${index+1}</span><i class="fa-solid fa-arrow-trend-up text-slate-500"></i></div><h3 class="mt-3 font-bold text-white">${title}</h3><p class="mt-1 text-xs text-slate-500">${owner}</p><p class="mt-4 border-t border-devBorder pt-3 text-xs text-slate-400">${stats}</p>`;
+            item.addEventListener('click',()=>showProjectDetails(card));trendingGrid.appendChild(item);
+        });
+
+        // Mobile navigation toggle.
+        const menuButton=document.getElementById('mobileMenuButton');const mobileMenu=document.getElementById('mobileMenu');
+        menuButton.addEventListener('click',()=>{const expanded=menuButton.getAttribute('aria-expanded')==='true';menuButton.setAttribute('aria-expanded',String(!expanded));mobileMenu.classList.toggle('hidden',expanded);menuButton.innerHTML=expanded?'<i class="fa-solid fa-bars"></i>':'<i class="fa-solid fa-xmark"></i>';});
+        mobileMenu.querySelectorAll('a').forEach(link=>link.addEventListener('click',()=>{mobileMenu.classList.add('hidden');menuButton.setAttribute('aria-expanded','false');menuButton.innerHTML='<i class="fa-solid fa-bars"></i>'; }));
+
+        applyProjectControls();applyExpertSearch();
+    });
+    </script>
+</body>
+</html>
